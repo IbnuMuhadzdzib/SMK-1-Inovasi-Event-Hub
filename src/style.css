@@ -1,0 +1,232 @@
+:root {
+    --blue-300:#68B8EC;
+    --blue-400:#36A1E5;
+    --blue-500:#0489DF;
+    --blue-600:#036EB2;
+    --blue-700:#036EB2;
+
+    --Base-White: #FFFFFF;
+    --Base-White-half: #ffffff7c;
+
+    --Base-Dark: #000000;
+    --Base-Dark-half: #0000007c;
+    --Base-Dark-light: #0000003c;
+
+}
+
+*, html {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+body {
+      font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+header {
+    background-color: transparent;
+    width: 100%;
+    position: fixed;
+    backdrop-filter: blur(4px);
+}
+
+.navbar {
+    display: flex;
+    padding: 2rem;
+    justify-content: space-between;
+}
+
+.title-text {
+    font-size: 2rem;
+    font-weight: bold;
+    text-decoration: none;
+    color: black;
+}
+
+.right-side {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    width: 50%;
+    gap: 2rem;
+}
+
+.link-container {
+    display: flex;
+    gap: 2rem;
+}
+
+.link-wrap {
+    list-style-type: none;
+}
+
+.link {
+    text-decoration: none;
+    color: black;
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+.button {
+    text-transform: uppercase;
+    background-color: var(--blue-500);
+    border: none;
+    border-radius: 5px;
+    padding: 1rem 2rem;
+    color: white;
+    font-weight: 600;
+    font-size: 1rem;
+    border:solid 2px var(--blue-600);
+    box-shadow: var(--blue-600) 0px 5px 0px 0px;
+    transition: all ease-in-out .2s;
+}
+
+.button:hover {
+    background-color: var(--blue-400);
+    scale: 95%;
+}
+
+#hero {
+    width: 100%;
+    height: 100vh;
+    overflow-y: hidden;
+}
+
+.hero-wrap {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-element-wrap {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    gap: 1.5rem;
+    padding: 8rem 4rem;
+}
+
+.sponsor-logo-wrap {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+.single-logo img {
+    width: 10vw;
+}
+.single-logo:nth-child(2) img {
+    width: 8vw;
+}
+.single-logo:nth-child(3) img {
+    width: 4vw;
+}
+
+.school-text {
+    font-weight: 500;
+    color: var(--Base-Dark-light);
+}
+
+.hero-title {
+    font-size: 4rem;
+}
+
+.hero-subtitle {
+    font-size: 1rem;
+    font-weight: 500;
+    margin-top: 0.8rem;
+}
+
+.hero-button-wrap {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.hero-button-wrap .button:nth-child(1) {
+    text-transform: uppercase;
+    background-color: var(--Base-White);
+    border: none;
+    border-radius: 10px;
+    padding: 1rem 2rem;
+    color: var(--Base-Dark-light);
+    font-weight: 600;
+    font-size: 1rem;
+    border:solid 2px var(--Base-Dark-light);
+    box-shadow: var(--Base-Dark-light) 0px 5px 0px 0px;
+    transition: all ease-in-out .2s;
+}
+
+.hero-button-wrap .button:nth-child(2) {
+    border-radius: 10px;
+}
+
+.hero-button-wrap .button:nth-child(1):hover {
+    background-color: var(--Base-White-half);
+    color: var(--Base-Dark-half);
+}
+
+.hero-image-wrap {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 4rem;
+}
+
+.hero-image-wrap img {
+    width: 35vw;
+}
+
+.event {
+    overflow-y: hidden;
+}
+
+.card-container {
+    display: flex;
+    overflow-x: auto;
+    gap: 2rem;
+}
+
+.card {
+    flex: 0 0 auto;
+    width: 40vw;
+    height: 20vh;
+    overflow-y: hidden;
+}
+
+.card-image {
+    width: 100%;
+    object-fit: cover;
+}
+
+.card-desc {
+    display: flex;
+    flex-direction: column;
+    gap: .3rem;
+}
+
+.card-desc-price p {
+    font-weight: 500;
+}
+
+.card-text {
+    position: relative;
+    bottom: 40%;
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem 2rem;
+    border-radius: 0px 0px 20px 20px;
+    background-color: transparent;
+    backdrop-filter: blur(20px);
+}
+
+#alur {
+    height: 100vh;
+    width: 100vw;
+}
