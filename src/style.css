@@ -24,6 +24,7 @@
 body {
       font-family: "Plus Jakarta Sans", sans-serif;
       scroll-behavior: smooth;
+      overflow-x: hidden;
 }
 
 
@@ -32,6 +33,7 @@ header {
     width: 100%;
     position: fixed;
     backdrop-filter: blur(4px);
+    z-index: 10;
 }
 
 .navbar {
@@ -199,13 +201,16 @@ header {
 }
 
 .event {
-    overflow-y: hidden;
     scroll-margin: 5rem;
+    height: 80vh;
+    padding: 3rem;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: none;
 }
 
 .card-container {
     display: flex;
-    overflow-x: auto;
     gap: 2rem;
 }
 
@@ -213,7 +218,6 @@ header {
     flex: 0 0 auto;
     width: 40vw;
     height: 20vh;
-    overflow-y: hidden;
     scroll-snap-align: start;
 }
 
@@ -243,7 +247,41 @@ header {
     backdrop-filter: blur(20px);
 }
 
-#alur {
-    height: 100vh;
-    width: 100vw;
+.alur {
+  position: relative;
+  max-width: 500px;
+  height: 100vh;
+  margin: auto;
+  padding: 40px 0;
+}
+
+/* Garis di tengah */
+.alur::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 4px;
+   background: repeating-linear-gradient(
+    to bottom,
+    #036EB2,
+    #036EB2 8px,
+    transparent 8px,
+    transparent 16px
+  );
+}
+
+.dot {
+    position: absolute;
+    top: 40px;
+    left: 50%;
+     transform: translateX(-50%);
+  width: 20px;
+  height: 20px;
+  background: white;
+  border: 3px solid #2196F3;
+  border-radius: 50%;
+  z-index: 2;
 }
