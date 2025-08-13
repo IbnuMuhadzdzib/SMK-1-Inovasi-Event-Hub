@@ -19,12 +19,13 @@
     margin: 0;
     box-sizing: border-box;
     scroll-behavior: smooth;
-    overflow-x: hidden;
 }
 
 body {
       font-family: "Plus Jakarta Sans", sans-serif;
+      scroll-behavior: smooth;
 }
+
 
 header {
     background-color: transparent;
@@ -183,8 +184,23 @@ header {
     width: 35vw;
 }
 
+.tentang {
+    padding: 2rem;
+    margin: 3rem 0;
+    scroll-margin: 5rem;
+}
+
+.tentang h2 {
+    font-size: 2rem;
+}
+
+.tentang span {
+    color: var(--blue-600);
+}
+
 .event {
     overflow-y: hidden;
+    scroll-margin: 5rem;
 }
 
 .card-container {
@@ -198,6 +214,7 @@ header {
     width: 40vw;
     height: 20vh;
     overflow-y: hidden;
+    scroll-snap-align: start;
 }
 
 .card-image {
